@@ -1,0 +1,29 @@
+﻿@model GeekFlix.Models.Package
+
+@{
+    ViewBag.Title = "Package Details";
+}
+
+<div class="container mt-4">
+    <div class="row">
+        <div class="col-md-6 col-lg-5 mx-auto">
+            <div class="card">
+                <div class="card-header bg-white">
+                    <h4 class="mb-0">Package Details</h4>
+                </div>
+
+                <div class="card-body">
+                    <div class="mb-3">
+                        <label class="form-label fw-bold">@Html.DisplayNameFor(model => model.Package_Name)</label>
+                        <p class="form-control-static bg-light p-2 rounded">@Html.DisplayFor(model => model.Package_Name)</p>
+                    </div>
+
+                    <div class="d-flex gap-2 mt-4">
+                        @Html.ActionLink("Edit", "Edit", new { id = Model.Package_ID }, new { @class = "btn btn-primary" })
+                        @Html.ActionLink("Back to List", "Index", null, new { @class = "btn btn-secondary" })
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

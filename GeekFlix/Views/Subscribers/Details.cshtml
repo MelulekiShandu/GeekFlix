@@ -1,0 +1,44 @@
+﻿@model GeekFlix.Models.Subscriber
+
+@{
+    ViewBag.Title = "Subscriber Details";
+}
+
+<div class="container mt-4">
+    <div class="row">
+        <div class="col-md-6 col-lg-5 mx-auto">
+            <div class="card">
+                <div class="card-header bg-white">
+                    <h4 class="mb-0">Subscriber Details</h4>
+                </div>
+
+                <div class="card-body">
+                    <dl class="row">
+                        <dt class="col-sm-4 fw-bold">Subscriber ID</dt>
+                        <dd class="col-sm-8">@Html.DisplayFor(model => model.Subscriber_ID)</dd>
+
+                        <dt class="col-sm-4 fw-bold">Name</dt>
+                        <dd class="col-sm-8">@Html.DisplayFor(model => model.Subscriber_Name)</dd>
+
+                        <dt class="col-sm-4 fw-bold">Email</dt>
+                        <dd class="col-sm-8">@Html.DisplayFor(model => model.Subscriber_Email)</dd>
+
+                        <dt class="col-sm-4 fw-bold">Months Subscribed</dt>
+                        <dd class="col-sm-8">@Html.DisplayFor(model => model.MonthsSubcribed)</dd>
+
+                        <dt class="col-sm-4 fw-bold">Subscription Fee</dt>
+                        <dd class="col-sm-8">@Html.DisplayFor(model => model.SubscriptionFee)</dd>
+
+                        <dt class="col-sm-4 fw-bold">Package</dt>
+                        <dd class="col-sm-8">@Html.DisplayFor(model => model.Packages.Package_Name)</dd>
+                    </dl>
+
+                    <div class="d-flex gap-2 mt-4">
+                        @Html.ActionLink("Edit", "Edit", new { id = Model.Subscriber_ID }, new { @class = "btn btn-primary" })
+                        @Html.ActionLink("Back to List", "Index", null, new { @class = "btn btn-secondary" })
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

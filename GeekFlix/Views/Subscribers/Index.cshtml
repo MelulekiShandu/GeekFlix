@@ -1,0 +1,66 @@
+﻿@model IEnumerable<GeekFlix.Models.Subscriber>
+
+@{
+    ViewBag.Title = "Subscribers";
+}
+
+<div class="container mt-4">
+    <div class="row">
+        <div class="col-md-11 mx-auto">
+            <div class="card">
+                <div class="card-header bg-white d-flex justify-content-between align-items-center">
+                    <h4 class="mb-0">Subscribers</h4>
+                    @Html.ActionLink("Create New Subscriber", "Create", null, new { @class = "btn btn-primary" })
+                </div>
+
+                <div class="card-body">
+                    @if (Model.Any())
+                    {
+                        <div class="table-responsive">
+                            <table class="table table-hover table-striped">
+                                <thead>
+                                    <tr>
+                                        <th>@Html.DisplayNameFor(model => model.Subscriber_ID)</th>
+                                        <th>@Html.DisplayNameFor(model => model.Subscriber_Name)</th>
+                                        <th>@Html.DisplayNameFor(model => model.Subscriber_Email)</th>
+                                        <th>@Html.DisplayNameFor(model => model.MonthsSubcribed)</th>
+                                        <th>@Html.DisplayNameFor(model => model.SubscriptionFee)</th>
+                                        <th>@Html.DisplayNameFor(model => model.Packages.Package_Name)</th>
+                                        <th class="text-center" style="width: 220px;">Actions</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    @foreach (var item in Model)
+                                    {
+                                        <tr>
+                                            <td>@Html.DisplayFor(modelItem => item.Subscriber_ID)</td>
+                                            <td>@Html.DisplayFor(modelItem => item.Subscriber_Name)</td>
+                                            <td>@Html.DisplayFor(modelItem => item.Subscriber_Email)</td>
+                                            <td>@Html.DisplayFor(modelItem => item.MonthsSubcribed)</td>
+                                            <td>@Html.DisplayFor(modelItem => item.SubscriptionFee)</td>
+                                            <td>@Html.DisplayFor(modelItem => item.Packages.Package_Name)</td>
+                                            <td class="text-center">
+                                                <div class="btn-group btn-group-sm" role="group">
+                                                    @Html.ActionLink("Edit", "Edit", new { id = item.Subscriber_ID }, new { @class = "btn btn-outline-primary" })
+                                                    @Html.ActionLink("Details", "Details", new { id = item.Subscriber_ID }, new { @class = "btn btn-outline-info" })
+                                                    @Html.ActionLink("Delete", "Delete", new { id = item.Subscriber_ID }, new { @class = "btn btn-outline-danger" })
+                                                </div>
+                                            </td>
+                                        </tr>
+                                    }
+                                </tbody>
+                            </table>
+                        </div>
+                    }
+                    else
+                    {
+                        <div class="text-center py-4">
+                            <p class="text-muted mb-0">No subscribers found.</p>
+                            @Html.ActionLink("Create your first subscriber", "Create", null, new { @class = "btn btn-primary mt-2" })
+                        </div>
+                    }
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

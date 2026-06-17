@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35825.156 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GeekFlix", "GeekFlix\GeekFlix.csproj", "{0BF1AAB1-B9FF-4BC1-A331-E81E4A9282DC}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{0BF1AAB1-B9FF-4BC1-A331-E81E4A9282DC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0BF1AAB1-B9FF-4BC1-A331-E81E4A9282DC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0BF1AAB1-B9FF-4BC1-A331-E81E4A9282DC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0BF1AAB1-B9FF-4BC1-A331-E81E4A9282DC}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D1ED32B7-7A46-4EEF-BBAD-7E1D3E478C10}
+	EndGlobalSection
+EndGlobal
